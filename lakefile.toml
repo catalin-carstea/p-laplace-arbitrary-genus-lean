@@ -676,7 +676,6 @@ roots = [
   "IntegralMaskExhaustion",
   "IntegratedBregmanCoercivity",
   "InteriorJetSchauder",
-  "IntrinsicMetricRescale",
   "IntrinsicSurfaceMetric",
   "InverseAdjointDerivative",
   "InverseNaturalGradientCurl",
@@ -2949,7 +2948,6 @@ globs = [
   "IntegralMaskExhaustion",
   "IntegratedBregmanCoercivity",
   "InteriorJetSchauder",
-  "IntrinsicMetricRescale",
   "IntrinsicSurfaceMetric",
   "InverseAdjointDerivative",
   "InverseNaturalGradientCurl",
@@ -4569,3 +4567,11 @@ globs = [
   "ZeroExtensionTranslation",
   "ZeroTraceFluxDifference",
 ]
+
+# This module needs a larger instance search limit than the default.
+[[lean_lib]]
+name = "PLaplaceLibraryLargeSearch"
+srcDir = "Library"
+roots = ["IntrinsicMetricRescale"]
+globs = ["IntrinsicMetricRescale"]
+leanOptions = { synthInstance.maxHeartbeats = 180000 }

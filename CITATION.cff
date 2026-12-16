@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the authors listed here and acknowledge the bundled upstream work separately."
+title: "The inverse boundary value problem for the p-Laplacian on bordered surfaces of arbitrary genus in Lean"
+type: software
+license: BSD-3-Clause
+authors:
+  - family-names: "Cârstea"
+    given-names: "Cătălin I."
+  - family-names: "Kar"
+    given-names: "Manas"
+  - family-names: "Mishra"
+    given-names: "Subham"
+repository-code: "https://github.com/catalin-carstea/p-laplace-arbitrary-genus-lean"
+abstract: "Lean proofs that the nonlinear Dirichlet-to-Neumann map of the p-Laplacian determines a metric on a bordered surface of arbitrary genus up to a boundary-fixing diffeomorphism, with the existence of noncritical solutions, a genus formula and related results."

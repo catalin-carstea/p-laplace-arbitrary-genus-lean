@@ -2,9 +2,9 @@
 
 The nine theorems were checked together as one Leanflow release on 16 December 2026. The check compiled [Solution.lean](../Solution.lean), [Consumer.lean](../Consumer.lean) and the assembly in [Proof/Glue](../Proof/Glue/), compared the statements with the reviewed reference, audited the axioms and replayed the proof in a fresh Lean kernel. The [release record](provenance/release.json) gives the contract and check identifiers and the library digests.
 
-The check used the other bundled modules as compiled libraries. Their sources here keep the module names and contents used to build those libraries. Recompiling them and comparing the result byte for byte with the checked libraries is a separate test. It has been done for 475 of the bundled modules, all identical. [Compared modules](provenance/source-match.txt)
+That check compiled 70 of the 5,793 bundled modules and used the other 5,723 as compiled libraries. All 5,723 have since been recompiled from the sources here, under their original package names, and compared byte for byte with those libraries. They match. `IntrinsicMetricRescale` needs the instance search limit set for it in `lakefile.toml`. The only differences are in leftover files beside one library module, `MorseHessianDeterminant`, which Lean does not load. [Compared modules](provenance/source-match.txt)
 
-In a fresh clone, Lake resolves all bundled modules, and a sample of 409 modules from the different parts of the package compiled without errors. Lake records the package name in compiled files, so they differ from the checked libraries in that respect. A complete build from a fresh clone has not been run yet. Follow the [build instructions](../README.md#build-and-check) to run it.
+On 17 December 2026 the whole package was built with Lake in a fresh clone of commit `7213491`. The [build instructions](../README.md#build-and-check) give the commands. All 5,793 modules compiled without errors or warnings, and `Check.lean` gave the expected output. Compiled files from this build record a different package name, so they are not byte-identical to the checked libraries.
 
 [Check.lean](../Check.lean) prints the axioms of the nine theorems and the two examples. Each should list only `propext`, `Classical.choice` and `Quot.sound`.
 

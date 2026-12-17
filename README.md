@@ -38,7 +38,7 @@ lake env lean Check.lean
 ```
 
 The package pins Lean 4.36.0-rc2 and Mathlib revision `2ddf59c8f14245864e6c0ed227a2dab76b9efea2`.
-The first build compiles 5,793 bundled modules and can take most of a day with one thread. Use a machine with at least 16 GiB of RAM and allow 15 GiB of free disk space.
+The first build compiles 5,793 bundled modules. It took about six and a half hours on a laptop with 16 GB of RAM, compiling one module at a time. Allow 30 GiB of free disk space.
 [Validation notes](docs/VALIDATION.md) give the release identifiers and the expected axiom output.
 
 | Path | Contents |

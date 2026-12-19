@@ -21,12 +21,30 @@ review. The reader passed the following scope.
   is twice the positive-increment integral. This is the real-line graph used
   on a localized coordinate piece.
 
-Check the proof interfaces with the pinned toolchain:
+The following command checks the local proof interfaces with the pinned toolchain.
 
 ~~~sh
 lake build +MathlibOnly.NoncriticalEquivalence +MathlibOnly.SobolevEquivalence +MathlibOnly.BoundaryTraceEquivalence
 ~~~
 
-The Mathlib-only modules cover the statement of Theorem 1.2 and the local
-function spaces above. The remaining released statements use their existing
-global trace, energy, and topology interfaces.
+## Recovery statements 1.1 and 1.3
+
+A separate independent reading by `/root/plaplace_statement_reader` passed
+the mathematical fidelity of the checksummed recovery statement. The compatible
+chart jets agree almost everywhere on overlaps in the source coordinates.
+The closure of the interior smooth jets in the finite product jet norm
+describes the kernel of the boundary trace. The quotient energy is the same
+partition-weighted infimum, including the metric density and factor `1/p`.
+
+Trace surjectivity makes equality for compatible lifts cover all trace data.
+Taking the Fréchet derivative recovers equality of the weak DN maps. In the
+other direction Euler's identity recovers the energy by evaluating each DN
+map on its own trace. See the released
+[zero-trace characterization](../Library/SurfaceZeroTrace.lean),
+[reduced-energy specification](../Library/SurfaceReducedResponse.lean), and
+[Euler identity](../Library/SurfaceReducedEuler.lean).
+
+The Mathlib-only recovery modules compile with the pinned Mathlib alone. The
+[compatible-jet adapter](../MathlibOnly/SurfaceSobolevEquivalence.lean) checks
+the correspondence of the local values and weak gradients. The global
+proof transport for the recovery statements is in progress.

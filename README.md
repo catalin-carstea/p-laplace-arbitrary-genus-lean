@@ -32,8 +32,14 @@ Each statement file can be copied into a project with only the pinned Mathlib
 dependency. The checked equivalence files connect these definitions to the
 released chart, flux, and function-space representations.
 
-The current interface covers Theorem 1.2 and the two local Sobolev graphs.
-See the [independent review](docs/MATHLIB_ONLY_REVIEW.md) for the scope and
+[MathlibOnly/Recovery.lean](MathlibOnly/Recovery.lean) states Theorems 1.1
+and 1.3 through equality of the reduced energy. The underlying surface jets,
+zero-trace closure, and chart energy are explicit in the Mathlib-only
+definitions. The published recovery proofs use the equivalent Dirichlet-to-Neumann
+formulation. The independent reading covers this correspondence and the Lean
+bridge to the full released boundary operator is being checked.
+
+See the [independent review](docs/MATHLIB_ONLY_REVIEW.md) for scope and
 verification commands.
 
 ## Manuscript and proofs

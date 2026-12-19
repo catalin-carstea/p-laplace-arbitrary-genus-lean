@@ -21,6 +21,21 @@ The surface $M$ is compact, connected and oriented, with smooth nonempty boundar
 
 All declarations are in the namespace `PLaplaceGenus`. Import [`Solution`](Solution.lean) to use them. The [examples](Consumer.lean) recover a weight on a known metric and pass between an isometry and equal boundary maps.
 
+## Mathlib-only statements and local definitions
+
+[MathlibOnly/Noncritical.lean](MathlibOnly/Noncritical.lean) states Theorem 1.2
+using the ordinary determinant, inverse metric, and Euclidean divergence in
+the half-plane charts. [MathlibOnly/Sobolev.lean](MathlibOnly/Sobolev.lean) and
+[MathlibOnly/BoundaryTrace.lean](MathlibOnly/BoundaryTrace.lean) give the
+independent local weak-derivative and fractional boundary graph definitions.
+Each statement file can be copied into a project with only the pinned Mathlib
+dependency. The checked equivalence files connect these definitions to the
+released chart, flux, and function-space representations.
+
+The current interface covers Theorem 1.2 and the two local Sobolev graphs.
+See the [independent review](docs/MATHLIB_ONLY_REVIEW.md) for the scope and
+verification commands.
+
 ## Manuscript and proofs
 
 The [LaTeX source](manuscript/p_Laplace_arbitrary_genus.tex) and [PDF](manuscript/p_Laplace_arbitrary_genus.pdf) are the draft that was formalized.

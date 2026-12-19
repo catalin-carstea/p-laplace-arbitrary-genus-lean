@@ -46,8 +46,14 @@ map on its own trace. See the released
 
 The Mathlib-only recovery modules compile with the pinned Mathlib alone. The
 [compatible-jet adapter](../MathlibOnly/SurfaceSobolevEquivalence.lean) checks
-the correspondence of the local values and weak gradients. The global
-proof transport for the recovery statements is in progress.
+the correspondence of the local values and weak gradients. The
+[trace adapter](../MathlibOnly/SurfaceTraceEquivalence.lean) proves that the
+boundary traces of two released sections agree exactly when the difference of
+their jets lies in the closure of the smooth interior jets. Its proof uses
+the isometric inclusion of the released section space into the finite product
+of chart jet spaces and the released characterization of the trace kernel.
+The remaining global proof transport for the recovery statements is in
+progress.
 
 
 ## Remaining statements

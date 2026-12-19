@@ -21,26 +21,26 @@ The surface $M$ is compact, connected and oriented, with smooth nonempty boundar
 
 All declarations are in the namespace `PLaplaceGenus`. Import [`Solution`](Solution.lean) to use them. The [examples](Consumer.lean) recover a weight on a known metric and pass between an isometry and equal boundary maps.
 
-## Mathlib-only statements and local definitions
+## Mathlib-only theorem statements
 
-[MathlibOnly/Noncritical.lean](MathlibOnly/Noncritical.lean) states Theorem 1.2
-using the ordinary determinant, inverse metric, and Euclidean divergence in
-the half-plane charts. [MathlibOnly/Sobolev.lean](MathlibOnly/Sobolev.lean) and
-[MathlibOnly/BoundaryTrace.lean](MathlibOnly/BoundaryTrace.lean) give the
-independent local weak-derivative and fractional boundary graph definitions.
-Each statement file can be copied into a project with only the pinned Mathlib
-dependency. The checked equivalence files connect these definitions to the
-released chart, flux, and function-space representations.
+The companions in [MathlibOnly](MathlibOnly) state all nine results using the
+pinned Mathlib. The statement files contain the definitions needed to read the
+theorems independently of the proof libraries.
 
-[MathlibOnly/Recovery.lean](MathlibOnly/Recovery.lean) states Theorems 1.1
-and 1.3 through equality of the reduced energy. The underlying surface jets,
-zero-trace closure, and chart energy are explicit in the Mathlib-only
-definitions. The published recovery proofs use the equivalent Dirichlet-to-Neumann
-formulation. The independent reading covers this correspondence and the Lean
-bridge to the full released boundary operator is being checked.
+| Results | Mathlib-only statements |
+| --- | --- |
+| 1.1 and 1.3 | [Unweighted and weighted recovery](MathlibOnly/Recovery.lean) |
+| 1.2 | [Existence of a noncritical solution](MathlibOnly/Noncritical.lean) |
+| 1.4 | [Uniform noncriticality for one boundary datum](MathlibOnly/FixedBoundaryData.lean) |
+| 1.6 | [Metric recovery from second responses](MathlibOnly/SecondResponse.lean) |
+| 1.7 | [Boundary winding and genus](MathlibOnly/Winding.lean) |
+| 11.5 | [Mixed recovery](MathlibOnly/MixedRecovery.lean) |
+| 12.2 | [Quadratic second response](MathlibOnly/QuadraticResponse.lean) |
+| A.1 | [Linear anisotropic recovery](MathlibOnly/LinearRecovery.lean) |
 
-See the [independent review](docs/MATHLIB_ONLY_REVIEW.md) for scope and
-verification commands.
+The [independent review](docs/MATHLIB_ONLY_REVIEW.md) records the mathematical
+correspondence and the scope of the checked Lean adapters to the released
+proofs.
 
 ## Manuscript and proofs
 

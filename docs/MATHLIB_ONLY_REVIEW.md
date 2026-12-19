@@ -48,3 +48,35 @@ The Mathlib-only recovery modules compile with the pinned Mathlib alone. The
 [compatible-jet adapter](../MathlibOnly/SurfaceSobolevEquivalence.lean) checks
 the correspondence of the local values and weak gradients. The global
 proof transport for the recovery statements is in progress.
+
+
+## Remaining statements
+
+The independent reader `/root/plaplace_statement_reader` passed the mathematical
+fidelity of Theorems 1.4, 1.6, 1.7, 11.5, 12.2, and A.1 after comparing their
+checksummed source to the frozen Lean statements and the selected manuscript.
+
+- Theorem 1.4 retains the fixed affine boundary datum, the norm in the same
+  compact coordinate cores, the common estimates over the exponent interval,
+  and the lower gradient bound.
+- Theorem 1.6 compares the common limits of the symmetric second quotients along
+  every smooth trace direction.
+- Theorem 1.7 retains the positive boundary parametrizations, physical density,
+  winding convention, and equality case. Its topology uses the alternating
+  cell count of a finite CW model and the rank of rational first homology of
+  the explicit disk attachment.
+- Theorem 11.5 minimizes the sum of the two energy terms over a common trace
+  fiber at the larger exponent. The radial integral of the released DN response
+  gives the reduced energy. See [SurfaceMixedRecovery](../Library/SurfaceMixedRecovery.lean).
+- Theorem 12.2 retains both quadratic infima. The subquadratic case uses the
+  quadratic-exponent trace fiber and restricts gradients on the critical set.
+- Theorem A.1 compares the weak current pairings for harmonic lifts using one
+  common subordinate partition. The released bounded lifts and bilinear
+  response exist, and agree with these pairings by harmonic uniqueness and
+  trace surjectivity. See [SurfaceLinearBoundaryResponse](../Library/SurfaceLinearBoundaryResponse.lean).
+
+All nine statement modules were compiled independently of the Tau Ceti
+libraries. The axiom audit of their proposition declarations reports only
+`propext`, `Classical.choice`, and `Quot.sound`. The full transport to the
+released proofs, including the disk-attachment homeomorphism and the
+identification with the bundled linear boundary response, is still open.

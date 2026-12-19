@@ -52,8 +52,13 @@ boundary traces of two released sections agree exactly when the difference of
 their jets lies in the closure of the smooth interior jets. Its proof uses
 the isometric inclusion of the released section space into the finite product
 of chart jet spaces and the released characterization of the trace kernel.
-The remaining global proof transport for the recovery statements is in
-progress.
+The
+[reduced-energy adapter](../MathlibOnly/SurfaceEnergyEquivalence.lean) checks
+both the equality of the two presentations of the infimum and the equivalence
+between equality of reduced energies and equality of the released nonlinear
+DN responses. The axiom audit reports `propext`, `Classical.choice`, and
+`Quot.sound`. The published proof entry points for 1.1 and 1.3 are in the
+original interface.
 
 
 ## Remaining statements

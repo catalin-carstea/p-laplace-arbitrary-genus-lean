@@ -84,7 +84,10 @@ checksummed source to the frozen Lean statements and the selected manuscript.
 - Theorem A.1 compares the weak current pairings for harmonic lifts using one
   common subordinate partition. The released bounded lifts and bilinear
   response exist, and agree with these pairings by harmonic uniqueness and
-  trace surjectivity. See [SurfaceLinearBoundaryResponse](../Library/SurfaceLinearBoundaryResponse.lean).
+  trace surjectivity. The [linear adapter](../MathlibOnly/LinearRecoveryEquivalence.lean)
+  proves this equivalence in Lean and checks the correspondence of the smoothness
+  and pullback predicates. See
+  [SurfaceLinearBoundaryResponse](../Library/SurfaceLinearBoundaryResponse.lean).
 
 Lean checks the correspondence of smooth traces, energy minimizers, the
 scalar directional derivative and the symmetric second quotient in the
@@ -97,5 +100,4 @@ trial space in the subquadratic case. The axiom audit of these adapters reports
 All nine statement modules were compiled independently of the Tau Ceti
 libraries. The axiom audit of their proposition declarations reports only
 `propext`, `Classical.choice`, and `Quot.sound`. The full transport to the
-released proofs, including the disk-attachment homeomorphism and the
-identification with the bundled linear boundary response, is still open.
+released proofs, including the disk-attachment homeomorphism, is still open.

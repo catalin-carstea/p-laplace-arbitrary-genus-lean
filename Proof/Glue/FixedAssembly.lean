@@ -38,7 +38,7 @@ set_option backward.isDefEq.respectTransparency false in
 `C¹` metric `g` with `‖g - g₀‖_{C^{1,α}} < ε` (hence a `C^{1,α}` metric), the variational solution `u` of `eq:dir` with
 trace `ℓ|∂M` has a `C²` representative `U` with `‖U - ℓ‖_{C^{2,α}} ≤ C ‖g - g₀‖_{C^{1,α}}` and
 `|dU|_{g₀} ≥ s₀ / 2` everywhere on `M`. -/
-theorem Glue.theorem_1_4
+theorem Glue.existsUniformFixedTraceBranch
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -161,5 +161,3 @@ theorem Glue.theorem_1_4
     u.exists_gradient_floor c hc horient hcover κ hκ hκimm G₀ hG₀ a ha g₀ hg₀ hlow⟩
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_1_4

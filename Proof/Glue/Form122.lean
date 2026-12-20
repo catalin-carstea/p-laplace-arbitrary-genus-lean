@@ -39,7 +39,7 @@ smooth `K` supported in `W` whose boundary values `k` have compact support in `�
 
 Then `2 (E(f+tk) - E(f) - t⟨Λ(f), k⟩)/t² → Q_f(k)` and the symmetric response tends to
 `Q_f(k)` as `t → 0`. -/
-theorem Glue.theorem_12_2
+theorem Glue.secondResponseFromQuadraticInfimum
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -129,5 +129,3 @@ theorem Glue.theorem_12_2
     exact key
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_12_2

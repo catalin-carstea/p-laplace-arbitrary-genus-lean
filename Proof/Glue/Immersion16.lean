@@ -34,7 +34,7 @@ variable {M ι : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [Connec
 boundary included.  If for every smooth real direction `k` the symmetric second responses
 `lim_{t→0} (E_j(f+tk) + E_j(f-tk) - 2E_j(f))/t²` of the two reduced energies exist and agree,
 then `Φ^* g₂ = g₁` for a smooth diffeomorphism `Φ` fixing `∂M` pointwise. -/
-theorem Glue.theorem_1_6
+theorem Glue.recoverMetricFromSecondResponses
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -69,5 +69,3 @@ theorem Glue.theorem_1_6
     gs₁ gs₂
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_1_6

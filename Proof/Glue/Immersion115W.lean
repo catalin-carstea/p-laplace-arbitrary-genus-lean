@@ -81,7 +81,7 @@ theorem glue_mixed_forward_of_pure_guarded
   have hg₂ := glue_ofIntrinsic_isSmooth hc g₂
   have hlin := mixedQuadraticLinearDNPremise_holds hc horient hcover root hroot e₂ he₂ he₂Top h₂
     _ _ hg₁ hg₂ α₁ α₂ hα₁ hα₂ hα₁pos hα₂pos hDN₂
-  obtain ⟨Φ₂, hfix₂, hpull₂⟩ := (theorem_A1 hc horient hcover root hroot hbd _ _
+  obtain ⟨Φ₂, hfix₂, hpull₂⟩ := (linearGaugeEquivalence hc horient hcover root hroot hbd _ _
     (wr_ofQuadraticMetric_isSmooth_of_contMDiff hc horient _ hg₁ α₁ hα₁ hα₁pos)
     (wr_ofQuadraticMetric_isSmooth_of_contMDiff hc horient _ hg₂ α₂ hα₂ hα₂pos)).mp hlin
   have heᵣ₂ : eᵣ ≠ 2 := by

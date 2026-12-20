@@ -27,7 +27,7 @@ neighbourhood `U` of `j(M)`, smooth extensions `G, S` of `g, σ` to `U` (with `S
 smooth real `u` on `U` with nowhere vanishing differential which solves
 `div_G (S |du|_G^{p-2} ∇_G u) = 0` classically in every chart of `U` (the divergence form
 `∂_k (S √det G |du|^{p-2} G^{kl} ∂_l u) = 0`), and `inf_M |d(u ∘ j)|_g > 0`. -/
-theorem Glue.theorem_1_2
+theorem Glue.existsNoncriticalSolution
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -100,5 +100,3 @@ theorem Glue.theorem_1_2
     exact ⟨ε, hε, fun x => ImmersionGlue.exists_unit_of_le_norm_mgradient g _ hε x (hb x)⟩
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_1_2

@@ -1,14 +1,37 @@
-import Consumer
-import Solution
+import MathlibOnly.Results
 
-#print axioms PLaplaceGenus.theorem_1_1
-#print axioms PLaplaceGenus.theorem_1_2
-#print axioms PLaplaceGenus.theorem_1_3
-#print axioms PLaplaceGenus.theorem_1_4
-#print axioms PLaplaceGenus.theorem_1_6
-#print axioms PLaplaceGenus.theorem_1_7
-#print axioms PLaplaceGenus.theorem_11_5
-#print axioms PLaplaceGenus.theorem_12_2
-#print axioms PLaplaceGenus.theorem_A_1
-#print axioms PLaplaceGenus.Consumer.knownMetric_weight_eq
-#print axioms PLaplaceGenus.Consumer.sameDN_of_boundaryFixingIsometry
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_1
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_2
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_3
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_4' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_4
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_6' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_6
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_1_7' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_1_7
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_11_5' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_11_5
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_12_2' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_12_2
+
+/-- info: 'PLaplaceGenus.MathlibOnly.theorem_A_1' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms PLaplaceGenus.MathlibOnly.theorem_A_1

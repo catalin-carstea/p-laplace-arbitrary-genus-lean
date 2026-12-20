@@ -1,5 +1,5 @@
 name = "p_laplace_arbitrary_genus_lean"
-defaultTargets = ["PLaplaceGenus"]
+defaultTargets = ["PLaplaceGenus", "MathlibOnly"]
 allowNonModules = true
 
 [[require]]

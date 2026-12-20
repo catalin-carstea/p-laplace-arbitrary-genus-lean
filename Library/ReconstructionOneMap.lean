@@ -5,7 +5,7 @@ import BoundaryFixingOrientationGlobal
 /-!
 # Reconstruction, step 3: one boundary-fixing map and transported coefficients
 
-`reconstruction_oneMap` applies `theorem_A1` to two smooth densities with the
+`reconstruction_oneMap` applies `linearGaugeEquivalence` to two smooth densities with the
 same weak linear Dirichlet-to-Neumann map and keeps a single smooth
 diffeomorphism `Φ` fixing every boundary point, orientation preserving in the
 chart readings, with `Φ^* C₂ = C₁`.
@@ -134,7 +134,7 @@ theorem reconstruction_oneMap [CompactSpace M] [ConnectedSpace M]
       SurfaceOrientationPreserving c Φ ∧
       SurfaceConductivityDensity.PullbackEq c Φ C₁ C₂ := by
   obtain ⟨Φ, hfix, hpull⟩ :=
-    (theorem_A1 hc horient hcover root hroot hbd C₁ C₂ h₁ h₂).1 hDN
+    (linearGaugeEquivalence hc horient hcover root hroot hbd C₁ C₂ h₁ h₂).1 hDN
   exact ⟨Φ, hfix, surfaceOrientationPreserving_of_boundaryFixing hc horient hcover hbd Φ hfix,
     hpull⟩
 

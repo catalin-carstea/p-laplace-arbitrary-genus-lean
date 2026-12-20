@@ -45,7 +45,7 @@ theorem theorem_A1_inverse_unconditional [CompactSpace M] [ConnectedSpace M]
 /-- **Theorem A.1.** For smooth conductivity densities on a compact connected bordered surface
 with nonempty boundary, the weak linear Dirichlet-to-Neumann maps coincide if and only if one
 density is the pullback of the other by a smooth diffeomorphism fixing the boundary pointwise. -/
-theorem theorem_A1 [CompactSpace M] [ConnectedSpace M]
+theorem linearGaugeEquivalence [CompactSpace M] [ConnectedSpace M]
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
       0 < (fderivWithin ℝ ((c i).coordinateChange (c j))
@@ -62,4 +62,3 @@ theorem theorem_A1 [CompactSpace M] [ConnectedSpace M]
 end PLaplaceGenus
 
 #print axioms PLaplaceGenus.theorem_A1_inverse_unconditional
-#print axioms PLaplaceGenus.theorem_A1

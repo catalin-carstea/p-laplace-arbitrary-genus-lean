@@ -24,7 +24,7 @@ theorem theorem_A_1 (c : ι → RelativelyCompactSurfaceChart M)
   unfold TheoremA1
   rw [sameLinearBoundaryPairings_iff (c := c) hc horient hcover root hroot]
   simp only [ConductivityDensity.pullbackEq_iff]
-  exact PLaplaceGenus.theorem_A1 (c := fun i ↦ (c i).toReleased) hc horient hcover root hroot hbd
+  exact PLaplaceGenus.linearGaugeEquivalence (c := fun i ↦ (c i).toReleased) hc horient hcover root hroot hbd
     C₁.toReleased C₂.toReleased (ConductivityDensity.isSmooth_iff C₁ |>.mp h₁)
     (ConductivityDensity.isSmooth_iff C₂ |>.mp h₂)
 

@@ -1,6 +1,6 @@
 # Proof guide
 
-Each theorem in [Solution.lean](../Solution.lean) calls a theorem of the same number in [Proof/Glue](../Proof/Glue/), which assembles results from [Library](../Library/).
+The [theorem table](../README.md) lists all nine proofs. The proof modules use the analytical and geometric results in [Library](../Library/) and the assembly in [Proof/Glue](../Proof/Glue/).
 
 ## Existence of a noncritical solution (1.2)
 

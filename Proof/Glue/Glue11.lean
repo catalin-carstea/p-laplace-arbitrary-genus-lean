@@ -48,7 +48,7 @@ theorem Glue.theorem_A_1
     SameWeakLinearDN hc horient C₁ C₂ ↔
       ∃ Φ : M ≃ₘ^∞⟮𝓡∂ 2, 𝓡∂ 2⟯ M, (∀ x ∈ (𝓡∂ 2).boundary M, Φ x = x) ∧
         SurfaceConductivityDensity.PullbackEq c Φ C₁ C₂ :=
-  theorem_A1 hc horient hcover root hroot hbd C₁ C₂ h₁ h₂
+  linearGaugeEquivalence hc horient hcover root hroot hbd C₁ C₂ h₁ h₂
 
 /-! ## Theorem 1.1 (`th:main`), conditional on the noncritical witness and transfer -/
 

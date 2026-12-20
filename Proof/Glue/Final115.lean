@@ -27,7 +27,7 @@ energy is `½ ∫ αⱼ |du|²_{gⱼ} dV_{gⱼ} + r⁻¹ ∫ σⱼ |du|^r_{gⱼ}
 if a single smooth diffeomorphism fixing `∂M` pointwise satisfies `α₂ ∘ Φ = α₁` and
 `Φ^*(σ₂^{2/(2-r)} g₂) = σ₁^{2/(2-r)} g₁`.  For a known metric both coefficients are
 determined. -/
-theorem Glue.theorem_11_5
+theorem Glue.mixedGaugeEquivalence
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -67,5 +67,3 @@ theorem Glue.theorem_11_5
     hσ₁ hσ₂ hα₁pos hα₂pos hσ₁pos hσ₂pos
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_11_5

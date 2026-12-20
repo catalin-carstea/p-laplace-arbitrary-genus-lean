@@ -23,7 +23,7 @@ variable {M ι : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [Connec
 /-- **Theorem 1.1.**  For smooth metrics `g₁, g₂` on `M` and `p ∈ (1, ∞) \ {2}`, the unweighted
 nonlinear Dirichlet-to-Neumann maps agree if and only if there is an orientation-preserving
 smooth diffeomorphism `Φ : M → M` with `Φ|∂M = id` and `Φ^* g₂ = g₁`. -/
-theorem Glue.theorem_1_1
+theorem Glue.unweightedGaugeEquivalence
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -45,5 +45,3 @@ theorem Glue.theorem_1_1
     (witnessPremise_of_orientedAtlas hc horient hcover hbd hp hpTop) g₁ g₂
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_1_1

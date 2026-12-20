@@ -1,12 +1,14 @@
 # How the statements appear in Lean
 
-[Solution.lean](../Solution.lean) contains the nine statements. [Proof/Geometry.lean](../Proof/Geometry.lean) defines the Hölder norms used in Theorem 1.4. The other definitions are in [Library](../Library/).
+The [theorem table](../README.md) links to the exact statement definitions and proofs.
+The statement of Theorem 1.4 includes its Hölder norms in
+[FixedBoundaryData.lean](../MathlibOnly/FixedBoundaryData.lean).
 
 ## Common conventions
 
 * **Surface.** `M : Type` is compact, connected and Hausdorff, with charts in `EuclideanHalfSpace 2`, a smooth structure and nonempty boundary. Metrics are Mathlib's `ContMDiffRiemannianMetric`, smooth up to the boundary.
-* **Charts and orientation.** Each statement holds for every finite family `c` of atlas charts with positive transition Jacobians whose half-radius sources cover `M`, one of them centred on the boundary. The family fixes the orientation. The trace space `BoundaryTraceSpace` is built on it and stands for $W^{1-1/p,p}(\partial M)$.
-* **Boundary maps.** $\Lambda_{p,\sigma,g}$ is the Fréchet derivative of the reduced energy $f\mapsto\min\{\tfrac1p\int\sigma|du|^p : u|_{\partial M}=f\}$. [`surfaceReducedEnergy_spec`](../Library/SurfaceReducedResponse.lean) shows that the derivative exists at every trace and equals the weak pairing $\int\sigma|du|^{p-2}\langle du,dv\rangle$. `SameSurfacePDN` states equality of these maps for every subordinate partition of unity.
+* **Charts and orientation.** Each statement holds for every finite family `c` of atlas charts with positive transition Jacobians whose half-radius sources cover `M`, one of them centred on the boundary. The family fixes the orientation. Compatible chart jets and their trace relation give the Sobolev traces on the boundary.
+* **Boundary maps.** $\Lambda_{p,\sigma,g}$ is the Fréchet derivative of the reduced energy $f\mapsto\min\{\tfrac1p\int\sigma|du|^p : u|_{\partial M}=f\}$. [`surfaceReducedEnergy_spec`](../Library/SurfaceReducedResponse.lean) shows that the derivative exists at every trace and equals the weak pairing $\int\sigma|du|^{p-2}\langle du,dv\rangle$. `SameReducedEnergy` expresses equality of the reduced energies for every compatible trace and subordinate partition of unity. The proof identifies this equality with equality of the boundary maps.
 * **Pullbacks** are written pointwise on tangent vectors.
 
 ## Individual theorems

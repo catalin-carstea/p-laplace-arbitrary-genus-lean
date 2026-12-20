@@ -24,7 +24,7 @@ variable {M ι : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [Connec
 and only if a smooth diffeomorphism fixing `∂M` pointwise pulls `σ₂^{2/(2-p)} g₂` back to
 `σ₁^{2/(2-p)} g₁`.  (ii) If `g₁ = g₂`, equality of the weighted maps forces `σ₁ = σ₂`, for every
 `1 < p < ∞` including `p = 2`. -/
-theorem Glue.theorem_1_3
+theorem Glue.weightedGaugeEquivalence
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -55,5 +55,3 @@ theorem Glue.theorem_1_3
     hσ₂pos
 
 end PLaplaceGenus
-
-#print axioms PLaplaceGenus.Glue.theorem_1_3

@@ -2,7 +2,7 @@
  "Consumer.lean": {
   "module": "Consumer",
   "origin": "project",
-  "sha256": "7429a8d13a8eaf7fa3f1d354cc5b6057efc9106b640de94f440f4dde025babef"
+  "sha256": "b9f3937e882d408c51c553836d48d3278bd077295885171250ad23042fc0996a"
  },
  "Library/ActualBoundaryNaturalGradientW12.lean": {
   "module": "ActualBoundaryNaturalGradientW12",
@@ -4477,7 +4477,7 @@
  "Library/ReconstructionOneMap.lean": {
   "module": "ReconstructionOneMap",
   "origin": "project",
-  "sha256": "72a181dca509824e1306b937878746e19c103a670564a0ebedc082f502af31e7"
+  "sha256": "5f15482c90f7739f9292a001096dfb41ad6168002633837928d5924cd9ecc92b"
  },
  "Library/ReconstructionRealize.lean": {
   "module": "ReconstructionRealize",
@@ -8512,7 +8512,7 @@
  "Library/TheoremA1Inverse.lean": {
   "module": "TheoremA1Inverse",
   "origin": "project",
-  "sha256": "382ad10c9c4952bc6f5c0ad85c59a304b920364253dff6fda105cffcc5f097fb"
+  "sha256": "90aee0bbf8ddea1c83654baf80c93b26d0a0971eb1ac68c8065102a21499d515"
  },
  "Library/TheoremA1InverseAssembly.lean": {
   "module": "TheoremA1InverseAssembly",
@@ -11399,6 +11399,181 @@
   "origin": "project",
   "sha256": "6085c1b379754fd7a62d9f3ec8d31856b97a7f8b26a2abdbb90512f68976df5a"
  },
+ "MathlibOnly/Boundary.lean": {
+  "module": "MathlibOnly.Boundary",
+  "origin": "project",
+  "sha256": "ad649c1787255930ef4e8d6c1ef687e747028810aabcea16cb222c1eb8615425"
+ },
+ "MathlibOnly/BoundaryTrace.lean": {
+  "module": "MathlibOnly.BoundaryTrace",
+  "origin": "project",
+  "sha256": "5853753c12d4eb3d688d5f6c01b51b5a2bcdc8c01252ecbcdcb284071b260d98"
+ },
+ "MathlibOnly/BoundaryTraceEquivalence.lean": {
+  "module": "MathlibOnly.BoundaryTraceEquivalence",
+  "origin": "project",
+  "sha256": "b5572b7e89095b85baddb7ab2c8366c4769051b824263ebcd8a4d1a08bfafbf7"
+ },
+ "MathlibOnly/FixedBoundaryData.lean": {
+  "module": "MathlibOnly.FixedBoundaryData",
+  "origin": "project",
+  "sha256": "dba774e4501fe74224cae54ca180c3d390f59d0eabb5b036782a9c9399db4402"
+ },
+ "MathlibOnly/FixedBoundaryResults.lean": {
+  "module": "MathlibOnly.FixedBoundaryResults",
+  "origin": "project",
+  "sha256": "391c7b8d4272a4afdf839f6b56573d68cda9b8ebe02c7061b29cc7140d7af284"
+ },
+ "MathlibOnly/LinearRecovery.lean": {
+  "module": "MathlibOnly.LinearRecovery",
+  "origin": "project",
+  "sha256": "82a4c98dfcad5ee1ac9b6f3654b936c67379ec73d5c341d1547f567111cd0a71"
+ },
+ "MathlibOnly/LinearRecoveryEquivalence.lean": {
+  "module": "MathlibOnly.LinearRecoveryEquivalence",
+  "origin": "project",
+  "sha256": "fb0581c6d60ddb7bde0a89b72d3aec4332f73cd57cfa4890f3ec76f31a2deeef"
+ },
+ "MathlibOnly/LinearResults.lean": {
+  "module": "MathlibOnly.LinearResults",
+  "origin": "project",
+  "sha256": "ae1cef3527d9fd0a9e3d35044541da2bb6c8798ec1f227ae92d4d5ef1b556d5a"
+ },
+ "MathlibOnly/MixedEquivalence.lean": {
+  "module": "MathlibOnly.MixedEquivalence",
+  "origin": "project",
+  "sha256": "9f0b00a7617ec1f0a4cb619ac934b8bc34fc9807d7136013d531d9eb5fb5afbf"
+ },
+ "MathlibOnly/MixedRecovery.lean": {
+  "module": "MathlibOnly.MixedRecovery",
+  "origin": "project",
+  "sha256": "6342e24a61d0aaf145d827c414bc9e72592593498a4ccf88a48b337488d43c46"
+ },
+ "MathlibOnly/MixedResults.lean": {
+  "module": "MathlibOnly.MixedResults",
+  "origin": "project",
+  "sha256": "ede5a292a291f0a0dfdb07075a7817c0407c798649233cc85fbde3b2adeb75cd"
+ },
+ "MathlibOnly/Noncritical.lean": {
+  "module": "MathlibOnly.Noncritical",
+  "origin": "project",
+  "sha256": "c081eca19f7ffb5e1607c8cb27859f196f8f72d9210ebf535e2c5211d4799779"
+ },
+ "MathlibOnly/NoncriticalEquivalence.lean": {
+  "module": "MathlibOnly.NoncriticalEquivalence",
+  "origin": "project",
+  "sha256": "f2ae6c105462453845ec0896f69c50e9d80d9e769d1d96d9a430fe9c128c8fe2"
+ },
+ "MathlibOnly/NoncriticalResults.lean": {
+  "module": "MathlibOnly.NoncriticalResults",
+  "origin": "project",
+  "sha256": "e023bf3a02edbe76f813c4b65335637f5bf5324719648161bfaae8299239ef52"
+ },
+ "MathlibOnly/QuadraticEquivalence.lean": {
+  "module": "MathlibOnly.QuadraticEquivalence",
+  "origin": "project",
+  "sha256": "bbd18d6955615d8d40b4fa82eb5701b2d1d8cf0d9c62db703f8c8db0e02d78cb"
+ },
+ "MathlibOnly/QuadraticResponse.lean": {
+  "module": "MathlibOnly.QuadraticResponse",
+  "origin": "project",
+  "sha256": "41ecb62ab147a967e9d14b537c9e37f400cc079770c2c3a5cf5d2ae6ac632e3a"
+ },
+ "MathlibOnly/QuadraticResults.lean": {
+  "module": "MathlibOnly.QuadraticResults",
+  "origin": "project",
+  "sha256": "6bb72b44d1b71752ea58643ccbcf93790351b289961c2e3c1d258a0659a31fb9"
+ },
+ "MathlibOnly/Recovery.lean": {
+  "module": "MathlibOnly.Recovery",
+  "origin": "project",
+  "sha256": "b9dbe607f2bdefc3f910696430596d62a64c62f7d81e0549819263df9ddd03e8"
+ },
+ "MathlibOnly/RecoveryResults.lean": {
+  "module": "MathlibOnly.RecoveryResults",
+  "origin": "project",
+  "sha256": "5f01cfc3bbb06847fbb13d89c87430f39589d163e14ab2df511ff4c2799f9a56"
+ },
+ "MathlibOnly/ResponseEquivalence.lean": {
+  "module": "MathlibOnly.ResponseEquivalence",
+  "origin": "project",
+  "sha256": "399328a3bbe23d8c42b0202c3a8ae8ddd9b3be92a2a204069c314314cd43f80a"
+ },
+ "MathlibOnly/Results.lean": {
+  "module": "MathlibOnly.Results",
+  "origin": "project",
+  "sha256": "ed453b25ec277fe3a1b4d3f0f23d047fb5e9b2db2993a2c60079487b778bca86"
+ },
+ "MathlibOnly/SecondResponse.lean": {
+  "module": "MathlibOnly.SecondResponse",
+  "origin": "project",
+  "sha256": "dad33048c35a36fc6ca906c06be71c334ca3f2befc96e8d90b6e0b7ed7a765e3"
+ },
+ "MathlibOnly/SecondResponseResults.lean": {
+  "module": "MathlibOnly.SecondResponseResults",
+  "origin": "project",
+  "sha256": "ae08696154daeb01ae247c7cc9b9d22b1fe38c58641d5ec81f89c433da7b8f89"
+ },
+ "MathlibOnly/SmoothBoundary.lean": {
+  "module": "MathlibOnly.SmoothBoundary",
+  "origin": "project",
+  "sha256": "8037a945c07e6acb33faef1fde0414e0927702c6746b4cd5567f517433895cfb"
+ },
+ "MathlibOnly/Sobolev.lean": {
+  "module": "MathlibOnly.Sobolev",
+  "origin": "project",
+  "sha256": "121451fae6b710f32525321ad38f74afa6c627f8da6788c226886e02302ba936"
+ },
+ "MathlibOnly/SobolevEquivalence.lean": {
+  "module": "MathlibOnly.SobolevEquivalence",
+  "origin": "project",
+  "sha256": "19e2415d0651f9a5e7218420d893fbc56badbb739ecd063efcd5a12f7e87b61d"
+ },
+ "MathlibOnly/SurfaceEnergy.lean": {
+  "module": "MathlibOnly.SurfaceEnergy",
+  "origin": "project",
+  "sha256": "b95aa7bd11ce8dbc4c9131a86f857c160c0e5e7d6afff20f774119858162c606"
+ },
+ "MathlibOnly/SurfaceEnergyEquivalence.lean": {
+  "module": "MathlibOnly.SurfaceEnergyEquivalence",
+  "origin": "project",
+  "sha256": "15214067b0d3c0b37f6c1f43ce2c01c61772c0e5a942658027fbcc702a6bb2b7"
+ },
+ "MathlibOnly/SurfaceSobolev.lean": {
+  "module": "MathlibOnly.SurfaceSobolev",
+  "origin": "project",
+  "sha256": "c6f5eb7aee773b63394553b9d8a63cb88f6a92f8a0883a7fe24385acd79a0f65"
+ },
+ "MathlibOnly/SurfaceSobolevEquivalence.lean": {
+  "module": "MathlibOnly.SurfaceSobolevEquivalence",
+  "origin": "project",
+  "sha256": "1319de1f35f80d2be8d583110d3c0f6e0f98272ba42ef70c4b66e92f37003119"
+ },
+ "MathlibOnly/SurfaceTopology.lean": {
+  "module": "MathlibOnly.SurfaceTopology",
+  "origin": "project",
+  "sha256": "0e139a06dd02e2f2e3459615b2ec8ead320e68d96a6a2942a1e8cc868adbca6b"
+ },
+ "MathlibOnly/SurfaceTopologyEquivalence.lean": {
+  "module": "MathlibOnly.SurfaceTopologyEquivalence",
+  "origin": "project",
+  "sha256": "f5bcd0b2ba7ef92f507a79d9a891630e602ab5d9500cba0500a3f706e03f79e7"
+ },
+ "MathlibOnly/SurfaceTraceEquivalence.lean": {
+  "module": "MathlibOnly.SurfaceTraceEquivalence",
+  "origin": "project",
+  "sha256": "07fd392500ee18aa997a7ab804ad8dc57bbf5b7763eda84ce7838d2642039d7e"
+ },
+ "MathlibOnly/Winding.lean": {
+  "module": "MathlibOnly.Winding",
+  "origin": "project",
+  "sha256": "4fbeee008ed9eb5034b676b2fd68088e8f29aad54cf997a6a1e7af747f862697"
+ },
+ "MathlibOnly/WindingResults.lean": {
+  "module": "MathlibOnly.WindingResults",
+  "origin": "project",
+  "sha256": "365cd0a4c08356f5f158fa013ac4fb6c7ee642b08f1d6195738159f827af7c06"
+ },
  "Proof/AdjointAbsorption.lean": {
   "module": "Proof.AdjointAbsorption",
   "origin": "project",
@@ -12232,27 +12407,27 @@
  "Proof/Glue/Final11.lean": {
   "module": "Proof.Glue.Final11",
   "origin": "project",
-  "sha256": "19061c390e229edc76dabec54ec2f0de95e89805e8d5dfc91784adc4b09f6b72"
+  "sha256": "4496363759a36adb32df348d9926a09dca9c6e157c9b0a180bfe9b8babeb0d42"
  },
  "Proof/Glue/Final115.lean": {
   "module": "Proof.Glue.Final115",
   "origin": "project",
-  "sha256": "1f587e29fc7910bcabaf5b0c37a142df8db87e9705ab84383f7fd688dc75b674"
+  "sha256": "f569fe75d9d5698eecc5f52e4af40bbd34dcdd4f0a4057eec0d431115795b553"
  },
  "Proof/Glue/Final12.lean": {
   "module": "Proof.Glue.Final12",
   "origin": "project",
-  "sha256": "513eed52f17a8fde4f9681f02ad7c417e855af0460a030322b31932951b0a256"
+  "sha256": "a847080085efbc9864475264506514ac25f89010a18eca9d7244a2f8a5824e6b"
  },
  "Proof/Glue/Final13.lean": {
   "module": "Proof.Glue.Final13",
   "origin": "project",
-  "sha256": "1ffdca74b7a80df7a5fc6ef61c98fb4a28fae75bdd5b44bdc511a5db296b025d"
+  "sha256": "e958f84a011a24a1416dc511ebc3f5acca5d872323ead4c12f99061a2d300266"
  },
  "Proof/Glue/FixedAssembly.lean": {
   "module": "Proof.Glue.FixedAssembly",
   "origin": "project",
-  "sha256": "80778950abc178c7cdc04d5271c9f0321ffc1c9b80b332bdb3fcb421eb74ee45"
+  "sha256": "c902a7187e3b1f902c0bacab3be1f551a40eb7cc0fef6d60b72232a687374c05"
  },
  "Proof/Glue/FixedEncoder.lean": {
   "module": "Proof.Glue.FixedEncoder",
@@ -12277,7 +12452,7 @@
  "Proof/Glue/Form122.lean": {
   "module": "Proof.Glue.Form122",
   "origin": "project",
-  "sha256": "b8889a5a3f32b3c56388d46f21586d56a99f1ce59c56160524f3f2567cdce0c1"
+  "sha256": "bab4ed9dca4b879fd7eb70d44bda2e3aa21bc1ba4f394dcb9cee3a09f261e4c7"
  },
  "Proof/Glue/Form122Sub.lean": {
   "module": "Proof.Glue.Form122Sub",
@@ -12292,7 +12467,7 @@
  "Proof/Glue/G17Complete.lean": {
   "module": "Proof.Glue.G17Complete",
   "origin": "project",
-  "sha256": "fffeaa13db6c4a84da0d1b9b4a407fd62b4fd9a8e0f220b20cda05064c310b5d"
+  "sha256": "c7b5695d0b4a08094e6dfcd02de42aa3b9b6c44684006be8a3a2b66c0fe5e159"
  },
  "Proof/Glue/G17Components.lean": {
   "module": "Proof.Glue.G17Components",
@@ -12472,7 +12647,7 @@
  "Proof/Glue/Glue11.lean": {
   "module": "Proof.Glue.Glue11",
   "origin": "project",
-  "sha256": "b8e2e5bcd72a25773b38309713c053b69bb5f504e2a963322b5faab6e8537f2a"
+  "sha256": "2e148ab10c27993a0eaefa3b4450db72c3fbcbb467b01b0f93c8afefd42c352c"
  },
  "Proof/Glue/GlueCommon.lean": {
   "module": "Proof.Glue.GlueCommon",
@@ -12492,7 +12667,7 @@
  "Proof/Glue/Immersion115W.lean": {
   "module": "Proof.Glue.Immersion115W",
   "origin": "project",
-  "sha256": "cd0fb6a9944d640401fe878978a29b330564132879d3d7f21c70d5801c8560fe"
+  "sha256": "d732915567d6d1dbfc49d0c516263a789d20accbc9b65e6d834ed54a163d117a"
  },
  "Proof/Glue/Immersion11W.lean": {
   "module": "Proof.Glue.Immersion11W",
@@ -12507,7 +12682,7 @@
  "Proof/Glue/Immersion16.lean": {
   "module": "Proof.Glue.Immersion16",
   "origin": "project",
-  "sha256": "a248b4dcd2c5816cea4a74bc0e4f058abf1b0ca9e121e79c2588ade8e9a1ea7d"
+  "sha256": "20740c516164c379f5523b48fa7ad980e60c7ffbd2f1ddebb71f1e719136f2fe"
  },
  "Proof/Glue/ImmersionConformal.lean": {
   "module": "Proof.Glue.ImmersionConformal",
@@ -13417,7 +13592,7 @@
  "Solution.lean": {
   "module": "Solution",
   "origin": "project",
-  "sha256": "458f0894be0dd1224d4e3f955ab13a427a440a5f2a844c0de232de618eccd536"
+  "sha256": "d5d5a0f0eaf6e3720b3a508154a929a3e0f7c9fc3257126bb7bcb9f30330a8e8"
  },
  "TauCeti/Algebra/AddCircle.lean": {
   "module": "TauCeti.Algebra.AddCircle",

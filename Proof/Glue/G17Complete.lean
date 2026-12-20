@@ -3,16 +3,10 @@ import Proof.Glue.G17Invariance
 import Proof.Glue.G17EndpointClauses
 
 /-!
-# Revised reference statement: Theorem 1.7 (`th:genus`, TeX lines 367–398)
+# Boundary winding and genus
 
-Revision of the draft `theorem_1_7` (`REFERENCE-DRAFT.lean`).  Only the topological part is
-changed: the draft's own `firstBetti` / `borderedSurfaceEulerChar` / `capGlue` /
-`CappedSurface` / `surfaceTopGenus` are replaced by Tau Ceti's `FiniteCWType`, `eulerChar`,
-`surfaceGenus` and the development's `BoundaryCappedSpace capBoundaryInclusion e`.  Hypotheses
-and the analytic clauses are unchanged.
-
-Imports are those available in the local development environment for the names used; in the
-reference file this theorem keeps the draft's import list plus `SurfaceCapNativeGenus`.
+The boundary current determines the maximal winding, and attaching the boundary
+disks relates the Euler characteristic to the genus.
 -/
 
 noncomputable section
@@ -78,7 +72,7 @@ the `Prop` witness).  `g_top` is `TauCeti.surfaceGenus` (half the rank of ration
 closed surface obtained by attaching one closed disc along each boundary circle, for every
 smooth parametrisation `e` of the boundary circles (one embedded circle per boundary component,
 covering `∂M`; at least one such `e` exists); `b = Fintype.card κ`. -/
-theorem Glue.theorem_1_7
+theorem Glue.genusFromBoundaryWinding
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
     (horient : ∀ i j, ∀ q ∈ ((c i).coordinateChange (c j)).source,
@@ -152,4 +146,3 @@ theorem Glue.theorem_1_7
 end PLaplaceGenus
 
 #print axioms PLaplaceGenus.Glue.exists_boundaryCircleFamily17
-#print axioms PLaplaceGenus.Glue.theorem_1_7

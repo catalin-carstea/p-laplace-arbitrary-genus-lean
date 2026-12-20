@@ -75,7 +75,10 @@ checksummed source to the frozen Lean statements and the selected manuscript.
 - Theorem 1.7 retains the positive boundary parametrizations, physical density,
   winding convention, and equality case. Its topology uses the alternating
   cell count of a finite CW model and the rank of rational first homology of
-  the explicit disk attachment.
+  the explicit disk attachment. The [topology adapter](../MathlibOnly/SurfaceTopologyEquivalence.lean)
+  checks that the two attachments are homeomorphic and that the Euler
+  characteristic and capped genus agree. Its axiom audit reports
+  `propext`, `Classical.choice`, and `Quot.sound`.
 - Theorem 11.5 minimizes the sum of the two energy terms over a common trace
   fiber at the larger exponent. The radial integral of the released DN response
   gives the reduced energy. The [mixed-energy adapter](../MathlibOnly/MixedEquivalence.lean)
@@ -103,5 +106,5 @@ trial space in the subquadratic case. The axiom audit of these adapters reports
 
 All nine statement modules were compiled independently of the Tau Ceti
 libraries. The axiom audit of their proposition declarations reports only
-`propext`, `Classical.choice`, and `Quot.sound`. The full transport to the
-released proofs, including the disk-attachment homeomorphism, is still open.
+`propext`, `Classical.choice`, and `Quot.sound`. The other transported theorem entry
+points are still being checked against the released proofs.

@@ -86,8 +86,9 @@ checksummed source to the frozen Lean statements and the selected manuscript.
   response exist, and agree with these pairings by harmonic uniqueness and
   trace surjectivity. The [linear adapter](../MathlibOnly/LinearRecoveryEquivalence.lean)
   proves this equivalence in Lean and checks the correspondence of the smoothness
-  and pullback predicates. See
-  [SurfaceLinearBoundaryResponse](../Library/SurfaceLinearBoundaryResponse.lean).
+  and pullback predicates. [`MathlibOnly.theorem_A_1`](../MathlibOnly/LinearResults.lean)
+  compiles against the released proof. Its axiom audit reports `propext`,
+  `Classical.choice`, and `Quot.sound`.
 
 Lean checks the correspondence of smooth traces, energy minimizers, the
 scalar directional derivative and the symmetric second quotient in the

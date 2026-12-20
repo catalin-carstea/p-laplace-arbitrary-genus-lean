@@ -13,7 +13,7 @@ namespace PLaplaceGenus.MathlibOnly
 variable {M : Type*} [TopologicalSpace M]
 
 /-- Reuse the same chart, relative ball, and containment proof in the released interface. -/
-def RelativelyCompactSurfaceChart.toReleased (c : RelativelyCompactSurfaceChart M) :
+abbrev RelativelyCompactSurfaceChart.toReleased (c : RelativelyCompactSurfaceChart M) :
     PLaplaceGenus.RelativelyCompactSurfaceChart M where
   chart := c.chart
   center := c.center

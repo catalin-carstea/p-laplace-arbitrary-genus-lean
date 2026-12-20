@@ -86,6 +86,14 @@ checksummed source to the frozen Lean statements and the selected manuscript.
   response exist, and agree with these pairings by harmonic uniqueness and
   trace surjectivity. See [SurfaceLinearBoundaryResponse](../Library/SurfaceLinearBoundaryResponse.lean).
 
+Lean checks the correspondence of smooth traces, energy minimizers, the
+scalar directional derivative and the symmetric second quotient in the
+[response adapter](../MathlibOnly/ResponseEquivalence.lean). The
+[quadratic adapter](../MathlibOnly/QuadraticEquivalence.lean) checks both
+quadratic infima against the released definitions. This includes the restricted
+trial space in the subquadratic case. The axiom audit of these adapters reports
+`propext`, `Classical.choice`, and `Quot.sound`.
+
 All nine statement modules were compiled independently of the Tau Ceti
 libraries. The axiom audit of their proposition declarations reports only
 `propext`, `Classical.choice`, and `Quot.sound`. The full transport to the

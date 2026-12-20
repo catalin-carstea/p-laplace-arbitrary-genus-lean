@@ -78,7 +78,10 @@ checksummed source to the frozen Lean statements and the selected manuscript.
   the explicit disk attachment.
 - Theorem 11.5 minimizes the sum of the two energy terms over a common trace
   fiber at the larger exponent. The radial integral of the released DN response
-  gives the reduced energy. See [SurfaceMixedRecovery](../Library/SurfaceMixedRecovery.lean).
+  gives the reduced energy. The [mixed-energy adapter](../MathlibOnly/MixedEquivalence.lean)
+  proves the equivalence between equality of the quotient energies and equality
+  of the released mixed boundary maps. Its axiom audit reports `propext`,
+  `Classical.choice`, and `Quot.sound`.
 - Theorem 12.2 retains both quadratic infima. The subquadratic case uses the
   quadratic-exponent trace fiber and restricts gradients on the critical set.
 - Theorem A.1 compares the weak current pairings for harmonic lifts using one

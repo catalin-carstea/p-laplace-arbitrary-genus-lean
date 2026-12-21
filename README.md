@@ -43,7 +43,7 @@ lake env lean Check.lean
 
 The package pins Lean 4.36.0-rc2 and Mathlib revision `2ddf59c8f14245864e6c0ed227a2dab76b9efea2`.
 The first build compiles the bundled proof libraries. It took about six and a half hours on a laptop with 16 GB of RAM, compiling one module at a time. Allow 30 GiB of free disk space.
-The [axiom check](Check.lean) covers the nine theorems. [Verification notes](docs/VALIDATION.md) describe the checks.
+The [Lean checks](Check.lean) cover the axiom lists and statement dependencies of all nine theorems. [Verification notes](docs/VALIDATION.md) describe the checks.
 
 | Path | Contents |
 | --- | --- |

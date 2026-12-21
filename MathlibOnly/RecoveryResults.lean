@@ -21,6 +21,9 @@ theorem preservesOrientation_iff (c : ι → RelativelyCompactSurfaceChart M) (�
   simp only [PLaplaceGenus.surfaceMapJacobian, PLaplaceGenus.euclideanJacobian, LinearMap.det_toMatrix]
   rfl
 
+-- Use Mathlib’s manifold instances in the public declaration type.
+attribute [-instance] IsManifold.one_of_two IsManifold.two_of_three
+  IsManifold.three_of_infty in
 theorem theorem_1_1
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)
@@ -41,6 +44,9 @@ theorem theorem_1_1
   exact PLaplaceGenus.Glue.unweightedGaugeEquivalence (fun i ↦ (c i).toReleased) hc horient hcover root hroot
     hbd hp hpTop hp₂ g₁ g₂
 
+-- Use Mathlib’s manifold instances in the public declaration type.
+attribute [-instance] IsManifold.one_of_two IsManifold.two_of_three
+  IsManifold.three_of_infty in
 theorem theorem_1_3
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)

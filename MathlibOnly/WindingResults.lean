@@ -18,6 +18,9 @@ variable {M ι : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [Connec
 
 attribute [local instance] SobolevChartFamily.sectionNormedAddCommGroup
 
+-- Use Mathlib’s manifold instances in the public declaration type.
+attribute [-instance] IsManifold.one_of_two IsManifold.two_of_three
+  IsManifold.three_of_infty in
 theorem theorem_1_7
     (c : ι → RelativelyCompactSurfaceChart M)
     (hc : ∀ i, (c i).chart ∈ atlas (EuclideanHalfSpace 2) M)

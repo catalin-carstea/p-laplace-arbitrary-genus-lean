@@ -12,6 +12,9 @@ namespace PLaplaceGenus.MathlibOnly
 variable {M ι : Type} [TopologicalSpace M] [T2Space M] [CompactSpace M] [ConnectedSpace M]
   [ChartedSpace (EuclideanHalfSpace 2) M] [IsManifold (𝓡∂ 2) ∞ M] [Fintype ι]
 
+-- Use Mathlib’s manifold instances in the public declaration type.
+attribute [-instance] IsManifold.one_of_two IsManifold.two_of_three
+  IsManifold.three_of_infty in
 /-- Existence of a noncritical solution. -/
 theorem theorem_1_2
     (c : ι → RelativelyCompactSurfaceChart M)
